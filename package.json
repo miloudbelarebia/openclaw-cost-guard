@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-cost-guard",
+  "version": "1.0.0",
+  "description": "Budget enforcement and cost alerts for OpenClaw API usage",
+  "license": "MIT",
+  "author": {
+    "name": "Miloud Belarebia",
+    "url": "https://2pidata.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/miloudbelarebia/openclaw-cost-guard"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "openclaw": ">=2026.1.26"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
